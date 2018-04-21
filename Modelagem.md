@@ -2,14 +2,26 @@
 
 ## Domínio
 
-### Trabalho
-
+### Agendamento Trabalho
 - trabalhador: Usuário;
+- trabalho : Trabalho;
 - cliente : Cliente;
 - status : Estado Trabalho;
 - data;
 - data fim;
 - observações []: Observação;
+
+### Trabalho
+- nome;
+- descrição;
+- preço : Tabela de Preço;
+
+### Tabela de Preço
+- valor;
+- data de criação;
+- data de atualização;
+- trabalho : Trabalho;
+- criador : Usuário;
 
 ### Observação;
 - conteúdo;
